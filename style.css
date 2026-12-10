@@ -1,0 +1,24 @@
+body{
+    background: linear-gradient(to bottom right,#0f2027 0%, 
+    #3b82f626 25%, #a855f7 50%, #f472b6 75%,#fbff24 100%);
+    height: 100vh;
+    text-align: center;
+    font-family: Arial, sans-serif;
+    color: white;
+}
+
+h1{
+    font-size: 8rem;
+    color: white;
+}
+
+p{
+    font-size: 4rem;
+    color: #fffacd;
+}
+
+button{
+    background: linear-gradient(to right, #f472b6 0%, #a855f7 50%, #fbff24 100%);
+    color: white;
+    font-size: 4rem;
+}

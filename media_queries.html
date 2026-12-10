@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0px;
+        }
+        .navbar{
+            /* width: 100vh; */
+            background-color: grey;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 25px;
+        }
+        a{
+            color: white;
+            text-decoration: none;
+        }
+        .nav-link{
+            display: flex;
+            gap: 20px;
+            /* justify-content: space-between; */
+        }
+        #welcome{
+            /* width: 100vh; */
+            font-family: Arial, Helvetica, sans-serif;
+            color: white;
+
+            height: 150px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 10px;
+            background-color: grey;
+            margin: 25px 0px 0px 0px;
+        }
+        #button{
+            height: 25px;
+            border: none;
+            border-radius: 5px;
+            background-color: blue;
+        }
+
+        #event{
+            display: flex;
+             gap: 20;
+             justify-content: space-around;
+            
+        }
+/* for tablet friendly */
+        @media (min-width: 600p-px) and (max-width: 900px){
+                 #event{
+                    flex-wrap: wrap;
+                 }
+        }
+
+        /* for mobile friendly */
+        @media (max-width:600px){
+            #event{
+                flex-direction: column;
+            }
+
+            .navbar{
+                flex-direction: column;
+                gap: 20px;
+            }
+
+            .nav-link{
+                 justify-content: flex-end;  
+            }
+        }
+        #event_typ{
+            text-align: center;
+            font-family: sans-serif;
+            color: white;
+             flex: 1; 
+            margin: 30px;
+            padding: 40px 20px;
+            background-color: grey;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+
+        }
+        button{
+            background-color: blue;
+            border: none;
+            height: 25px;
+            border-radius: 5px;
+        }
+
+    </style>
+</head>
+    <header>
+        <div class="navbar">
+            <div><h2>TECH FEST</h2></div>
+            <div class="nav-link">
+                <a href="#">Home</a>
+                <a href="#">Events</a>
+                <a href="#">About</a>
+                <a href="#">Contact</a>
+            </div>
+        </div>
+
+    </header>
+
+    <section id="welcome">
+        <div><h1>Welcome to Fest |</h1></div>
+        <div ><button id="button">RegisterNow</button></div>
+    </section>
+
+    <section id="event">
+        <div id="event_typ">
+            <diV><h1>Event 1</h1></diV>
+            <div><p>Description and date</p></div>
+            <div><p><button>View Details</p></button></div>
+        </div>
+        <div id="event_typ">
+            <diV><h1>Event 2</h1></diV>
+            <div><p>Description and date</p></div>
+            <div><p><button>View Details</p></button></div>
+        </div>
+        <div id="event_typ">
+            <diV><h1>Event 3</h1></diV>
+            <div><p>Description and date</p></div>
+            <div><p><button>View Details</p></button></div>
+        </div>
+    </section>
+</body>
+</html>
